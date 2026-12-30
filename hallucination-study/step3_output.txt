@@ -1,0 +1,49 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10035.85it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 10208.17it/s]
+train 50 of 1200
+train 100 of 1200
+train 150 of 1200
+train 200 of 1200
+train 250 of 1200
+train 300 of 1200
+train 350 of 1200
+train 400 of 1200
+train 450 of 1200
+train 500 of 1200
+train 550 of 1200
+train 600 of 1200
+train 650 of 1200
+train 700 of 1200
+train 750 of 1200
+train 800 of 1200
+train 850 of 1200
+train 900 of 1200
+train 950 of 1200
+train 1000 of 1200
+train 1050 of 1200
+train 1100 of 1200
+train 1150 of 1200
+train 1200 of 1200
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 14831.04it/s]
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 13432.72it/s]
+test 50 of 600
+test 100 of 600
+test 150 of 600
+test 200 of 600
+test 250 of 600
+test 300 of 600
+test 350 of 600
+test 400 of 600
+test 450 of 600
+test 500 of 600
+test 550 of 600
+test 600 of 600
+        model  accuracy  precision  recall  macro_f1  within_task  missed  false_alarms
+     majority     0.650      0.000   0.000     0.394        0.383     210             0
+    task_only     0.747      0.645   0.614     0.718        0.426      81            71
+response_only     0.760      0.676   0.605     0.729        0.478      83            61
+ with_context     0.767      0.655   0.705     0.748        0.602      62            78
+        sbert     0.658      0.509   0.695     0.648        0.498      64           141
+          nli     0.618      0.470   0.705     0.612        0.538      62           167
+       hybrid     0.782      0.670   0.743     0.766        0.649      54            77

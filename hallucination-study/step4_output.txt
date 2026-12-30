@@ -1,0 +1,3 @@
+hybrid minus with_context
+  macro_f1     +0.018   95% range -0.004 to +0.037   not conclusive
+  within_task  +0.046   95% range +0.009 to +0.082   conclusive at the 95% level

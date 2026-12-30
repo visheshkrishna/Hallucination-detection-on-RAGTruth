@@ -1,0 +1,14 @@
+       model  accuracy  precision  recall  macro_f1  within_task  missed  false_alarms
+with_context     0.798      0.714   0.705     0.777        0.687     278           267
+  plus_worst     0.803      0.725   0.700     0.781        0.689     283           250
+
+Hallucinations caught, by task:
+          with_context  plus_worst
+task                              
+Data2txt         0.914       0.912
+QA               0.562       0.569
+Summary          0.225       0.201
+
+plus_worst minus with_context
+  macro_f1     +0.004   95% range -0.002 to +0.010   not conclusive
+  within_task  +0.002   95% range -0.008 to +0.011   not conclusive
